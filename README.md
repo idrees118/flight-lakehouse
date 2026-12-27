@@ -1,3 +1,4 @@
+![Map of airborne aircraft](docs/map.png)
 # Flight Lakehouse
 
 A batch pipeline that takes aircraft positions from the OpenSky API and loads them into Delta tables on Databricks.
